@@ -2,7 +2,7 @@
 Just prints random ASCII in different modes
 
 Help message:
-'''
+```
 Usage: noise [color] [bold] [mode]
 
 Random terminal visual effects.
@@ -35,8 +35,8 @@ Modes:
   rain
   "heavy rain"
   sparkle
-'''
+```
 
 # install
 compiler defaults to gcc
-'sudo ./install.sh ${"compiler"}'
+`sudo ./install.sh ${"compiler"}`
